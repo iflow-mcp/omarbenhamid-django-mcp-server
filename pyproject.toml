@@ -1,5 +1,5 @@
 [project]
-name = "django-mcp-server"
+name = "iflow-mcp_omarbenhamid-django-mcp-server"
 version = "0.5.6"
 description = "Django MCP Server is a Django extensions to easily enable AI Agents to interact with Django Apps through the Model Context Protocol it works equally well on WSGI and ASGI"
 authors = [
@@ -27,6 +27,9 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
 ]
 
+[project.scripts]
+iflow-mcp_omarbenhamid-django-mcp-server = "mcp_server.run_server:main"
+
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
@@ -39,4 +42,3 @@ pytest-django = "^4.11.1"
 uvicorn = "^0.34.3"
 djangorestframework-csv = "^3.0.2"
 drf-excel = "^2.5.3"
-
